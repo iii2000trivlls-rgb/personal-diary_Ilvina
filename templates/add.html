@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="form-container">
+    <h2>✏️ Новая запись</h2>
+    
+    <form method="POST" class="entry-form">
+        <div class="form-group">
+            <label for="title">Заголовок</label>
+            <input type="text" name="title" id="title" placeholder="Введите заголовок..." required>
+        </div>
+        
+        <div class="form-group">
+            <label for="content">Текст записи</label>
+            <textarea name="content" id="content" rows="12" placeholder="Напишите что-нибудь..."></textarea>
+        </div>
+        
+        <div class="form-actions">
+            <button type="submit" class="btn-save">💾 Сохранить</button>
+            <a href="{{ url_for('index') }}" class="btn-cancel">Отмена</a>
+        </div>
+    </form>
+</div>
+{% endblock %}
